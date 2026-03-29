@@ -1,0 +1,38 @@
+
+go install -tags 'sqlite3' github.com/golang-migrate/migrate/v4/cmd/migrate@latest
+
+migrate create -ext sql -dir ./cmd/migrate/migrations -seq create_users_table
+migrate create -ext sql -dir ./cmd/migrate/migrations -seq create_events_table
+migrate create -ext sql -dir ./cmd/migrate/migrations -seq create_attendees_table
+migrate create -ext sql -dir ./cmd/migrate/migrations -seq create_users_table
+
+
+go run ./cmd/migrate/main.go up 
+
+https://www.youtube.com/watch?v=ERZadn9artM
+
+
+https://github.com/patni1992/Rest-api-in-go-gin/blob/main/cmd/migrate/main.go
+https://codingwithpatrik.dev/content/deploy-go-rest-api-to-aws-ec2
+
+https://github.com/Pavelevich/llm-checker
+
+
+export CGO_ENABLED=1
+# Ensure your MSYS2 mingw64/bin is in your PATH so Go can find 'gcc'
+export PATH=$PATH:/mingw64/bin
+
+
+# 1. Enable CGO
+export CGO_ENABLED=1
+
+# 2. Force a fresh install with the sqlite3 build tag
+go install -tags 'sqlite3' github.com/golang-migrate/migrate/v4/cmd/migrate@latest
+
+
+
+migrate -help
+
+
+
+https://youtu.be/ERZadn9artM?t=1394

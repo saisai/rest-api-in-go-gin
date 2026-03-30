@@ -1,0 +1,17 @@
+go install github.com/golangci/golangci-lint/cmd/golangci-lint@latest
+
+
+https://github.com/golangci/golangci-lint
+
+https://github.com/air-verse/air
+
+
+curl -X POST http://localhost:8080/form_post \
+  -d "message=hello&nick=world"
+  
+  
+  
+  
+ https://gin-gonic.com/en/docs/routing/query-and-post-form/
+ 
+ https://github.com/gin-gonic/gin
